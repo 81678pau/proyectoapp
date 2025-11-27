@@ -1,0 +1,59 @@
+.navbar-custom {
+    background-color: #e6ddd6 !important;
+    /* Beige color from image */
+    padding: 1rem 2rem;
+}
+
+.navbar-brand-custom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.2;
+    color: #000;
+    text-decoration: none;
+}
+
+.logo-p {
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid #000;
+    padding: 0 10px;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+.logo-text {
+    font-family: 'Times New Roman', Times, serif;
+    /* Serif font for main text */
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.logo-subtext {
+    font-family: sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.nav-link-custom {
+    color: #000 !important;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    margin: 0 15px;
+}
+
+.nav-link-custom:hover {
+    color: #555 !important;
+}
+
+.btn-login-admin {
+    background-color: transparent;
+    border: 1px solid #000;
+    color: #000;
+    padding: 5px 15px;
+    font-family: 'Times New Roman', Times, serif;
+}

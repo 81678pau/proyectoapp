@@ -1,0 +1,22 @@
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Categories</h2>
+        <a routerLink="/categories/new" class="btn btn-primary">Add Category</a>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4" *ngFor="let cat of categories">
+            <div class="card h-100">
+                <img [src]="cat.imageUrl || 'https://via.placeholder.com/150'" class="card-img-top" alt="{{cat.name}}">
+                <div class="card-body">
+                    <h5 class="card-title">{{cat.name}}</h5>
+                    <p class="card-text">{{cat.description}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div *ngIf="categories.length === 0" class="alert alert-info">
+        No categories found.
+    </div>
+</div>

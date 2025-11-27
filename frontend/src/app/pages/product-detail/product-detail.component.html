@@ -1,0 +1,25 @@
+<div class="container mt-5" *ngIf="product">
+    <div class="row">
+        <div class="col-md-6">
+            <img [src]="product.imageUrl || 'https://via.placeholder.com/400'" class="img-fluid rounded"
+                alt="{{product.name}}">
+        </div>
+        <div class="col-md-6">
+            <h2>{{product.name}}</h2>
+            <p class="text-muted">Category ID: {{product.categoryId}}</p>
+            <h3 class="text-success">${{product.price}}</h3>
+            <p>{{product.description}}</p>
+            <ul class="list-group mb-3">
+                <li class="list-group-item">Stock: {{product.stock}}</li>
+                <li class="list-group-item" *ngIf="product.size">Size: {{product.size}}</li>
+                <li class="list-group-item" *ngIf="product.color">Color: {{product.color}}</li>
+            </ul>
+            <button class="btn btn-primary btn-lg me-2">Add to Cart</button>
+            <a routerLink="/products" class="btn btn-secondary btn-lg">Back to List</a>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5" *ngIf="!product">
+    <div class="alert alert-warning">Product not found or loading...</div>
+</div>
