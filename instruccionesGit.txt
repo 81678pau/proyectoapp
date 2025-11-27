@@ -1,0 +1,9 @@
+Estos son los comandos para subir cambios al repositorio
+
+git add .
+
+git commit -m "tu mensaje descriptivo de los cambios que estas agregando"
+
+git push -u origin main
+
+git pull
